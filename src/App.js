@@ -1,16 +1,14 @@
-import React from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import HomePage from "./pages/HomePage";
 import AboutPage from "./pages/AboutPage";
 import ServicesPage from "./pages/ServicesPage";
-import ContactPage from "./pages/ContactPage";
 import LocationsPage from "./pages/LocationsPage";
 
 export default function App() {
   return (
-    <Router>
+    <BrowserRouter basename="/hoyos">
       <div className="flex flex-col min-h-screen">
         <Navbar />
 
@@ -25,6 +23,6 @@ export default function App() {
 
         <Footer />
       </div>
-    </Router>
+    </BrowserRouter>
   );
 }

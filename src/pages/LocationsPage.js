@@ -5,7 +5,7 @@ const locations = [
     city: "Dallas",
     address: "11214 Garland Rd, Dallas, TX 75218",
     hours: "Mon-Sat: 8am - 7:30pm, Sun: 9am-5pm",
-    phone: "(214) 555-1234",
+    phone: "(214) 320-6090",
     mapEmbed:
       "https://www.google.com/maps?q=11214+Garland+Rd,+Dallas,+TX+75218&output=embed",
   },
@@ -13,7 +13,7 @@ const locations = [
     city: "Mesquite",
     address: "1735 N Galloway Ave, Mesquite, TX 75149",
     hours: "Mon-Sat: 8am - 7:30pm, Sun: 9am-5pm",
-    phone: "(972) 555-5678",
+    phone: "(972) 329-7570",
     mapEmbed:
       "https://www.google.com/maps?q=1735+N+Galloway+Ave,+Mesquite,+TX+75149&output=embed",
   },
